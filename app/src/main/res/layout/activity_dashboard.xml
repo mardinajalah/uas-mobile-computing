@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/pet_cream">
+ <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+  <TextView android:id="@+id/textGreeting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Halo, Pet Lover!" android:textColor="@color/pet_text" android:textSize="28sp" android:textStyle="bold"/>
+  <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Apa yang dibutuhkan hewanmu hari ini?" android:textColor="@color/pet_muted" android:textSize="15sp"/>
+  <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp" app:cardBackgroundColor="@color/pet_primary" app:cardCornerRadius="20dp">
+   <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PROMO PETCARE" android:textColor="@color/white" android:textStyle="bold"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="Diskon 15% untuk penitipan pertama" android:textColor="@color/white" android:textSize="20sp" android:textStyle="bold"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Perawatan penuh kasih, setiap hari." android:textColor="#FFFFE8D7"/>
+   </LinearLayout>
+  </com.google.android.material.card.MaterialCardView>
+  <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="25dp" android:layout_marginBottom="8dp" android:text="Menu Utama" android:textColor="@color/pet_text" android:textSize="19sp" android:textStyle="bold"/>
+  <com.google.android.material.card.MaterialCardView android:id="@+id/menuServices" style="@style/MenuCard"><TextView style="@style/MenuText" android:text="🏠  Layanan Penitipan\n      Pilih layanan terbaik"/></com.google.android.material.card.MaterialCardView>
+  <com.google.android.material.card.MaterialCardView android:id="@+id/menuBooking" style="@style/MenuCard"><TextView style="@style/MenuText" android:text="📅  Buat Booking\n      Jadwalkan penitipan"/></com.google.android.material.card.MaterialCardView>
+  <com.google.android.material.card.MaterialCardView android:id="@+id/menuPets" style="@style/MenuCard"><TextView style="@style/MenuText" android:text="🐶  Hewan Saya\n      Lihat profil hewan"/></com.google.android.material.card.MaterialCardView>
+  <com.google.android.material.card.MaterialCardView android:id="@+id/menuStatus" style="@style/MenuCard"><TextView style="@style/MenuText" android:text="✅  Status Penitipan\n      Pantau booking saat ini"/></com.google.android.material.card.MaterialCardView>
+  <com.google.android.material.card.MaterialCardView android:id="@+id/menuProfile" style="@style/MenuCard"><TextView style="@style/MenuText" android:text="👤  Profil &amp; Informasi\n      Kontak dan tentang kami"/></com.google.android.material.card.MaterialCardView>
+  <com.google.android.material.card.MaterialCardView android:id="@+id/menuLogout" style="@style/MenuCard" app:strokeColor="#FFD0C4BD"><TextView style="@style/MenuText" android:text="🚪  Logout" android:textColor="@color/pet_primary"/></com.google.android.material.card.MaterialCardView>
+ </LinearLayout>
+</ScrollView>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="pet_primary">#A64B2A</color>
+    <color name="pet_primary_dark">#71341E</color>
+    <color name="pet_secondary">#E99B63</color>
+    <color name="pet_cream">#FFF8F0</color>
+    <color name="pet_surface">#FFFFFF</color>
+    <color name="pet_text">#33251F</color>
+    <color name="pet_muted">#74645C</color>
+    <color name="pet_success">#2E7D58</color>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/pet_cream">
+ <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" app:navigationIcon="@drawable/ic_back" app:title="Hewan Saya"/>
+ <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+  <com.google.android.material.card.MaterialCardView style="@style/ContentCard" app:cardBackgroundColor="#FFFFE8D7"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal" android:padding="20dp"><TextView android:layout_width="64dp" android:layout_height="64dp" android:gravity="center" android:text="🐱" android:textSize="42sp"/><TextView android:id="@+id/petSummary" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Milo • Kucing\nDomestic Shorthair • 2 tahun" android:textColor="@color/pet_text" android:textSize="17sp" android:textStyle="bold"/></LinearLayout></com.google.android.material.card.MaterialCardView>
+  <TextView style="@style/PageTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:text="Perbarui profil sementara"/>
+  <EditText android:id="@+id/petEditName" style="@style/Field" android:hint="Nama hewan *" android:text="Milo"/>
+  <EditText android:id="@+id/petEditType" style="@style/Field" android:hint="Jenis hewan *" android:text="Kucing"/>
+  <EditText android:id="@+id/petEditBreed" style="@style/Field" android:hint="Ras" android:text="Domestic Shorthair"/>
+  <EditText android:id="@+id/petEditAge" style="@style/Field" android:hint="Umur (tahun)" android:inputType="number" android:text="2"/>
+  <com.google.android.material.button.MaterialButton android:id="@+id/buttonUpdatePet" android:layout_width="match_parent" android:layout_height="54dp" android:text="Perbarui Tampilan"/>
+  <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:gravity="center" android:text="Data tidak disimpan setelah aplikasi ditutup." android:textColor="@color/pet_muted" android:textSize="12sp"/>
+ </LinearLayout></ScrollView>
+</LinearLayout>

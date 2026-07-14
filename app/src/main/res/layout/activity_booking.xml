@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/pet_cream">
+ <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" app:navigationIcon="@drawable/ic_back" app:title="Buat Booking"/>
+ <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+  <TextView style="@style/PageTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Data pemilik"/>
+  <EditText android:id="@+id/inputOwner" style="@style/Field" android:hint="Nama pemilik *" android:inputType="textPersonName"/>
+  <TextView style="@style/PageTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Data hewan"/>
+  <EditText android:id="@+id/inputPet" style="@style/Field" android:hint="Nama hewan *" android:inputType="textPersonName"/>
+  <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Jenis hewan" android:textColor="@color/pet_muted"/>
+  <Spinner android:id="@+id/spinnerPetType" style="@style/Field" android:minHeight="50dp"/>
+  <EditText android:id="@+id/inputBreed" style="@style/Field" android:hint="Ras *"/>
+  <EditText android:id="@+id/inputAge" style="@style/Field" android:hint="Umur (tahun) *" android:inputType="number"/>
+  <TextView style="@style/PageTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="Jadwal penitipan"/>
+  <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Layanan" android:textColor="@color/pet_muted"/>
+  <Spinner android:id="@+id/spinnerService" style="@style/Field" android:minHeight="50dp"/>
+  <EditText android:id="@+id/inputDate" style="@style/Field" android:clickable="true" android:focusable="false" android:hint="Tanggal masuk *" android:drawableEnd="@android:drawable/ic_menu_my_calendar"/>
+  <EditText android:id="@+id/inputDuration" style="@style/Field" android:hint="Durasi (hari) *" android:inputType="number"/>
+  <EditText android:id="@+id/inputNotes" style="@style/Field" android:gravity="top" android:hint="Catatan khusus (opsional)" android:inputType="textMultiLine" android:minLines="3"/>
+  <com.google.android.material.button.MaterialButton android:id="@+id/buttonConfirmBooking" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="12dp" android:text="Konfirmasi Booking"/>
+ </LinearLayout></ScrollView>
+</LinearLayout>

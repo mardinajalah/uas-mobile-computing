@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AplikasiPenitipanHewanPetCare" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/pet_secondary</item>
+        <item name="colorSecondary">@color/pet_primary</item>
+        <item name="android:statusBarColor">@color/pet_primary_dark</item>
+    </style>
+</resources>
