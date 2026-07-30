@@ -1,12 +1,153 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/pet_cream">
- <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" app:navigationIcon="@drawable/ic_back" app:title="Layanan PetCare"/>
- <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
-  <TextView style="@style/PageTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pilih perawatan terbaik"/>
-  <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20dp" android:text="Semua layanan ditangani pet sitter berpengalaman." android:textColor="@color/pet_muted"/>
-  <com.google.android.material.card.MaterialCardView style="@style/ContentCard"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp"><TextView style="@style/PageTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="☀️ Penitipan Harian"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bermain, makan terjadwal, dan pemantauan selama jam operasional.\nRp75.000 / hari"/><com.google.android.material.button.MaterialButton android:id="@+id/chooseDaily" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="end" android:text="Pilih Layanan"/></LinearLayout></com.google.android.material.card.MaterialCardView>
-  <com.google.android.material.card.MaterialCardView style="@style/ContentCard"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp"><TextView style="@style/PageTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🌙 Penitipan Menginap"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kamar nyaman, makan, bermain, dan laporan harian.\nRp125.000 / hari"/><com.google.android.material.button.MaterialButton android:id="@+id/chooseStay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="end" android:text="Pilih Layanan"/></LinearLayout></com.google.android.material.card.MaterialCardView>
-  <com.google.android.material.card.MaterialCardView style="@style/ContentCard"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp"><TextView style="@style/PageTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🛁 Grooming"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mandi, pengeringan, sisir, potong kuku, dan pembersihan telinga.\nRp90.000 / sesi"/><com.google.android.material.button.MaterialButton android:id="@+id/chooseGrooming" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="end" android:text="Pilih Layanan"/></LinearLayout></com.google.android.material.card.MaterialCardView>
-  <com.google.android.material.card.MaterialCardView style="@style/ContentCard"><LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp"><TextView style="@style/PageTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="❤️ Perawatan Khusus"/><TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pendampingan obat, kebutuhan senior, dan perhatian ekstra.\nRp160.000 / hari"/><com.google.android.material.button.MaterialButton android:id="@+id/chooseSpecial" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="end" android:text="Pilih Layanan"/></LinearLayout></com.google.android.material.card.MaterialCardView>
- </LinearLayout></ScrollView>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pet_cream"
+    android:orientation="vertical">
+
+ <com.google.android.material.appbar.MaterialToolbar
+     android:id="@+id/toolbar"
+     android:layout_width="match_parent"
+     android:layout_height="?attr/actionBarSize"
+     app:navigationIcon="@drawable/ic_back"
+     app:title="Layanan PetCare" />
+
+ <ScrollView
+     android:layout_width="match_parent"
+     android:layout_height="0dp"
+     android:layout_weight="1">
+
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      android:padding="18dp">
+
+   <TextView
+       style="@style/PageTitle"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:text="Pilih perawatan terbaik" />
+
+   <TextView
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:layout_marginBottom="20dp"
+       android:text="Semua layanan ditangani pet sitter berpengalaman."
+       android:textColor="@color/pet_muted" />
+
+   <com.google.android.material.card.MaterialCardView style="@style/ContentCard">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+     <TextView
+         style="@style/PageTitle"
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:text="☀️ Penitipan Harian" />
+
+     <TextView
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:text="Bermain, makan terjadwal, dan pemantauan selama jam operasional.\nRp75.000 / hari" />
+
+     <com.google.android.material.button.MaterialButton
+         android:id="@+id/chooseDaily"
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:layout_gravity="end"
+         android:text="Pilih Layanan" />
+    </LinearLayout>
+   </com.google.android.material.card.MaterialCardView>
+
+   <com.google.android.material.card.MaterialCardView style="@style/ContentCard">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+     <TextView
+         style="@style/PageTitle"
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:text="🌙 Penitipan Menginap" />
+
+     <TextView
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:text="Kamar nyaman, makan, bermain, dan laporan harian.\nRp125.000 / hari" />
+
+     <com.google.android.material.button.MaterialButton
+         android:id="@+id/chooseStay"
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:layout_gravity="end"
+         android:text="Pilih Layanan" />
+    </LinearLayout>
+   </com.google.android.material.card.MaterialCardView>
+
+   <com.google.android.material.card.MaterialCardView style="@style/ContentCard">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+     <TextView
+         style="@style/PageTitle"
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:text="🛁 Grooming" />
+
+     <TextView
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:text="Mandi, pengeringan, sisir, potong kuku, dan pembersihan telinga.\nRp90.000 / sesi" />
+
+     <com.google.android.material.button.MaterialButton
+         android:id="@+id/chooseGrooming"
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:layout_gravity="end"
+         android:text="Pilih Layanan" />
+    </LinearLayout>
+   </com.google.android.material.card.MaterialCardView>
+
+   <com.google.android.material.card.MaterialCardView style="@style/ContentCard">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+     <TextView
+         style="@style/PageTitle"
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:text="❤️ Perawatan Khusus" />
+
+     <TextView
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:text="Pendampingan obat, kebutuhan senior, dan perhatian ekstra.\nRp160.000 / hari" />
+
+     <com.google.android.material.button.MaterialButton
+         android:id="@+id/chooseSpecial"
+         android:layout_width="wrap_content"
+         android:layout_height="wrap_content"
+         android:layout_gravity="end"
+         android:text="Pilih Layanan" />
+    </LinearLayout>
+   </com.google.android.material.card.MaterialCardView>
+  </LinearLayout>
+ </ScrollView>
 </LinearLayout>

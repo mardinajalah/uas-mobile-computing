@@ -1,16 +1,75 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="@drawable/login_background">
- <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="600dp" android:gravity="center" android:orientation="vertical" android:padding="28dp">
-  <TextView android:layout_width="88dp" android:layout_height="88dp" android:background="@drawable/circle_paw" android:gravity="center" android:text="🐾" android:textSize="40sp"/>
-  <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="PetCare" android:textColor="@color/pet_primary_dark" android:textSize="34sp" android:textStyle="bold"/>
-  <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="30dp" android:text="Tempat nyaman untuk sahabat kesayangan" android:textColor="@color/pet_muted" android:textSize="15sp"/>
-  <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Email">
-   <com.google.android.material.textfield.TextInputEditText android:id="@+id/inputEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textEmailAddress"/>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@drawable/login_background">
+ <LinearLayout
+     android:layout_width="match_parent"
+     android:layout_height="wrap_content"
+     android:minHeight="600dp"
+     android:gravity="center"
+     android:orientation="vertical"
+     android:padding="28dp">
+  <TextView
+      android:layout_width="88dp"
+      android:layout_height="88dp"
+      android:background="@drawable/circle_paw"
+      android:gravity="center"
+      android:text="🐾"
+      android:textSize="40sp"/>
+  <TextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="20dp"
+      android:text="PetCare"
+      android:textColor="@color/pet_primary_dark"
+      android:textSize="34sp"
+      android:textStyle="bold"/>
+  <TextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginBottom="30dp"
+      android:text="Tempat nyaman untuk sahabat kesayangan"
+      android:textColor="@color/pet_muted"
+      android:textSize="15sp"/>
+  <com.google.android.material.textfield.TextInputLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:hint="Email">
+   <com.google.android.material.textfield.TextInputEditText
+       android:id="@+id/inputEmail"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:inputType="textEmailAddress"/>
   </com.google.android.material.textfield.TextInputLayout>
-  <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:hint="Password" app:endIconMode="password_toggle" xmlns:app="http://schemas.android.com/apk/res-auto">
-   <com.google.android.material.textfield.TextInputEditText android:id="@+id/inputPassword" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPassword"/>
+  <com.google.android.material.textfield.TextInputLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="12dp"
+      android:hint="Password"
+      app:endIconMode="password_toggle"
+      xmlns:app="http://schemas.android.com/apk/res-auto">
+   <com.google.android.material.textfield.TextInputEditText
+       android:id="@+id/inputPassword"
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:inputType="textPassword"/>
   </com.google.android.material.textfield.TextInputLayout>
-  <com.google.android.material.button.MaterialButton android:id="@+id/buttonLogin" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="24dp" android:text="Login" android:textSize="16sp"/>
-  <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="Demo: gunakan email dan password apa saja" android:textColor="@color/pet_muted" android:textSize="12sp"/>
+  <com.google.android.material.button.MaterialButton
+      android:id="@+id/buttonLogin"
+      android:layout_width="match_parent"
+      android:layout_height="56dp"
+      android:layout_marginTop="24dp"
+      android:text="Login"
+      android:textSize="16sp"/>
+  <TextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="18dp"
+      android:text="Demo: gunakan email dan password apa saja"
+      android:textColor="@color/pet_muted"
+      android:textSize="12sp"/>
  </LinearLayout>
 </ScrollView>
